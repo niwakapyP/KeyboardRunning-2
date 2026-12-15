@@ -7,7 +7,6 @@ Created by niwakaP
 ©2026 niwakaP & niwakapython.com
 ! Warring Prohibition of AI training without authorization.
 """
-
 import pygame
 from defs import *
 pygame.init()
