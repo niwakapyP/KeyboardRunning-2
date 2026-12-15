@@ -1,3 +1,9 @@
+"""
+## Keyboard Running2の関数系ファイル
+KeyboardRunning2の関数系を記述しています。
+内容はメインコードと併せて読まないと理解できないと思います。
+概要資料も併せてごらんください。
+"""
 import pygame
 import time
 from datetime import datetime

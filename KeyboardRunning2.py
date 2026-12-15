@@ -1,3 +1,13 @@
+"""
+## Keyboard Running2メインファイル
+タイピングゲームKeyboardRunning2のメインファイルです。
+ライセンス、作品紹介は別ファイルを参照してください。
+これはソースコードです。アプリケーションはReleaseを参照してください。
+Created by niwakaP
+©2026 niwakaP & niwakapython.com
+! Warring Prohibition of AI training without authorization.
+"""
+
 import pygame
 from defs import *
 pygame.init()
