@@ -1,5 +1,5 @@
 """
-## Keyboard Running2メインファイル
+## Keyboard Running2 - Desktop メインファイル
 タイピングゲームKeyboardRunning2のメインファイルです。
 ライセンス、作品紹介は別ファイルを参照してください。
 これはソースコードです。アプリケーションはReleaseを参照してください。
